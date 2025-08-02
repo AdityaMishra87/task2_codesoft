@@ -1,0 +1,134 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+.container{
+    width: auto;
+    margin: auto;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-container{
+  width: 100%;
+  height: 70px;
+    background: #222;
+    color: #fff;
+   padding: 20px 10px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+}
+#title{
+    float: left;
+    margin-left: 0;
+}
+.nav-container{
+    float: right;
+    display:flex;
+    justify-content:center;
+}
+ .list-container{
+    margin: 0px;
+    padding: 24px 0px 5px 30px;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+#list{
+   margin-right: 40px;
+   list-style: none;
+   text-decoration: none;
+   display: inline;
+}
+a{
+    color: #f7efef;
+    text-decoration: none;
+}
+
+.hero{
+    background: #ccc;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.hero .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.hero-text{
+    flex: 1;
+    padding-right: 30px;
+
+}
+.hero-text h2{
+    font-size: 36px;
+    margin-bottom: 10px;
+
+    
+}
+.hero-text p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.hero-image img{
+    width: 100%;
+    max-width: 300px;
+    border-radius:10px ;
+
+}
+.about{
+    background: #fff;
+    padding: 60px 0;
+    display: flex;
+    float: right;
+    margin: auto;
+
+}
+.about .container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+    
+}
+.about-image img{
+    width: 250px;
+    border-radius: 10px;
+
+}
+.about-text{
+    flex: 1;
+    padding-left: 30px;
+}
+.about-text h3{
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+.about-text p{
+    margin-bottom: 15px;
+}
+.btn{
+    background: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    display: inline-block;
+    border-radius: 5px;
+    transition: background 0.3 ease;
+}
+.btn:hover{
+    background: #0056b3;
+}
